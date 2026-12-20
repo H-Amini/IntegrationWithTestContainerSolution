@@ -15,7 +15,7 @@ public class GetAllControllerTestTests : IClassFixture<CustomFactory>
     private readonly Faker<CustomerRequest> _customerGenerator = new Faker<CustomerRequest>()
         .RuleFor(x => x.Email, faker => faker.Person.Email)
         .RuleFor(x => x.FullName, faker => faker.Person.FullName)
-        .RuleFor(x => x.GitHubUsername, "ZahraBayatgh")
+        .RuleFor(x => x.GitHubUsername, "H-Amini")
         .RuleFor(x => x.DateOfBirth, faker => faker.Person.DateOfBirth.Date);
 
     public GetAllControllerTestTests(CustomFactory apiFactory)
@@ -55,3 +55,4 @@ public class GetAllControllerTestTests : IClassFixture<CustomFactory>
         customersResponse!.Customers.Should().BeEmpty();
     }
 }
+

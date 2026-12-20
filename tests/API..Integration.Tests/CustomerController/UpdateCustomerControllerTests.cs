@@ -16,7 +16,7 @@ public class UpdateControllerTestTests : IClassFixture<CustomFactory>
     private readonly Faker<CustomerRequest> _customerGenerator = new Faker<CustomerRequest>()
         .RuleFor(x => x.Email, faker => faker.Person.Email)
         .RuleFor(x => x.FullName, faker => faker.Person.FullName)
-        .RuleFor(x => x.GitHubUsername, "ZahraBayatgh")
+        .RuleFor(x => x.GitHubUsername, "H-Amini")
         .RuleFor(x => x.DateOfBirth, faker => faker.Person.DateOfBirth.Date);
 
     public UpdateControllerTestTests(CustomFactory apiFactory)
@@ -66,3 +66,4 @@ public class UpdateControllerTestTests : IClassFixture<CustomFactory>
         error.Errors["Email"][0].Should().Be($"{invalidEmail} is not a valid email address");
     }
 }
+

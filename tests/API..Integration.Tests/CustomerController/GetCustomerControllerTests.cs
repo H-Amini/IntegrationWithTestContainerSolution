@@ -15,7 +15,7 @@ public class GetControllerTestTests : IClassFixture<CustomFactory>
     private readonly Faker<CustomerRequest> _customerGenerator = new Faker<CustomerRequest>()
         .RuleFor(x => x.Email, faker => faker.Person.Email)
         .RuleFor(x => x.FullName, faker => faker.Person.FullName)
-        .RuleFor(x => x.GitHubUsername, "ZahraBayatgh")
+        .RuleFor(x => x.GitHubUsername, "H-Amini")
         .RuleFor(x => x.DateOfBirth, faker => faker.Person.DateOfBirth.Date);
 
     public GetControllerTestTests(CustomFactory apiFactory)
@@ -50,3 +50,4 @@ public class GetControllerTestTests : IClassFixture<CustomFactory>
         response.StatusCode.Should().Be(HttpStatusCode.NotFound);
     }
 }
+
